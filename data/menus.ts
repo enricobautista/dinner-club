@@ -739,6 +739,11 @@ export const menus: Menu[] = [
         heading: "Primo",
         items: [
           {
+            name: "Aguachiles",
+            recipeSlug: "aguachiles",
+            blurb: "Fresh shrimp cured in lime with serrano, cilantro, cucumber, and avocado."
+          },
+          {
             name: "Tallarines Verdes",
             recipeSlug: "tallarines-verdes",
             blurb: "Peruvian pasta with creamy spinach, basil, and queso fresco sauce."
