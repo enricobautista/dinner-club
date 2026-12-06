@@ -698,8 +698,9 @@ export const menus: Menu[] = [
   {
     slug: "DICE-latin-american-caribbean-menu",
     potluck: true,
-    location: "TBD",
+    location: "2017 Maydell Dr., Tampa, FL 33619",
     dateISO: "2026-12-06",
+    time: "5:30 PM",
     hosts: ["Dr. Perez Colon", "USF Wellness Committee", "USF DICE"],
     guestLimit: 100,
     guests: [],
