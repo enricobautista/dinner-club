@@ -1859,6 +1859,25 @@ export const recipes: Recipe[] = [
       "Whip heavy cream with powdered sugar and vanilla until stiff peaks form. Spread over cake and finish with cinnamon."
     ]
   },
+  {
+    slug: "yuzu-kosho-steak-sauce",
+    title: "Yuzu Kosho Steak Sauce",
+    course: "Secondo",
+    type: "sauce",
+    blurb: "Spicy citrus and scallion sauce for steak.",
+    ingredients: [
+      "2 tbsp yuzu kosho",
+      "3 tbsp olive oil",
+      "1/2 cup scallion, finely chopped",
+      "1 tsp soy sauce",
+      "1 wedge of lemon",
+      "1 tsp sugar",
+    ],
+    steps: [
+      "Mix the yuzu kosho, olive oil, soy sauce, lemon juice, and sugar until well combined.",
+      "Stir in the finely chopped scallion and serve with steak.",
+    ],
+  },
 ];
 
 export function getRecipe(slug?: string) {
